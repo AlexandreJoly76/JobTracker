@@ -1,0 +1,3 @@
+<%= turbo_stream.prepend "jobs", partial: "jobs/job", locals: { job: @job } %>
+
+<%= turbo_stream.update "flash", partial: "layouts/flash" %>

@@ -1,0 +1,7 @@
+<div id="flash" class="fixed top-20 right-5 z-50 flex flex-col gap-3">
+  <% flash.each do |key, value| %>
+    <div data-controller="notification" class="px-5 py-4 rounded-xl shadow-lg bg-white border border-slate-200 text-slate-800">
+      <%= value %>
+    </div>
+  <% end %>
+</div>

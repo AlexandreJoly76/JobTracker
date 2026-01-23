@@ -1,0 +1,56 @@
+# ======================
+# Ruby / Rails
+# ======================
+
+/.bundle
+/vendor/bundle
+/log/*
+/tmp/*
+/storage/*
+!/log/.keep
+!/tmp/.keep
+!/storage/.keep
+
+# Database
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/db/*.sqlite3-shm
+/db/*.sqlite3-wal
+
+# ======================
+# Environment variables & secrets
+# ======================
+
+.env
+.env.*
+config/master.key
+config/credentials/*.key
+
+# ======================
+# Assets / Frontend
+# ======================
+
+/node_modules
+/app/assets/builds/*
+!/app/assets/builds/.keep
+
+# Tailwind / JS build artifacts
+/public/assets
+/public/packs
+
+# ======================
+# OS / Editor
+# ======================
+
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+*.swp
+
+# ======================
+# Logs & reports
+# ======================
+
+*.log
+coverage
